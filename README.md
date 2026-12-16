@@ -25,9 +25,7 @@ Here are some ideas to get you started:
   </a>
 </div>
 
-- 🎓 I'm currently pursuing B.TECH in Electronics and Communication Engineering from NSUT, Delhi
-
-- 🌱 I'm currently learning Web Development using ReactJs and DSA in C++
+- 🎓 I have completed B.TECH in Electronics and Communication Engineering from NSUT, Delhi
 
 ![Priyanshu's GitHub Stats](https://github-readme-stats.vercel.app/api?username=pri-k&show_icons=true&locale=en&theme=transparent)
 
